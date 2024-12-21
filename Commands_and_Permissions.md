@@ -153,6 +153,7 @@ This documentation provides detailed information about each command, its usage, 
 - **`/item (material) [quantity]`**: Gives you an item
   - **`(material)`**: Requires Material.
   - **`[quantity]`**: Optional.
+  - **Permission**: `kore.item`
 
 
 ## Permissions Overview
